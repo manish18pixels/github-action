@@ -5,4 +5,6 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: first step
-              run: echo "Hello, World!" 
+              run: echo "Hello, World!"
+            - name: job fail intentionally 
+              run: exit 1
